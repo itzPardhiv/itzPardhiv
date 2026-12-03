@@ -1,369 +1,278 @@
+
+<!-- ENGINEERING PORTFOLIO -->
+
 <div align="center">
 
-# A.J. Pardhiv
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=201D17&height=180&section=header&text=A.J.%20PARDHIV&fontColor=E7AF61&fontSize=48&fontFamily=monospace&fontAlignY=42&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20DATA%20SCIENCE&descSize=15&descAlignY=68" alt="A.J. Pardhiv — Engineering Portfolio"/>
 
-### B.Tech 3rd Year · Artificial Intelligence & Data Science
-
-I build **AI, machine learning, data, and software projects**
-to learn by solving real problems.
+<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=B96832&height=3" />
 
 <br/>
 
-<a href="https://github.com/itzPardhiv">GitHub</a>
-  ·   <a href="https://www.linkedin.com/in/aj-pardhiv-406a40333">LinkedIn</a>
-  ·   <a href="mailto:itzpardhiv@gmail.com">Email</a>
+![Education](https://img.shields.io/badge/B.TECH-AI%20%26%20DATA%20SCIENCE-906332?style=for-the-badge&labelColor=201D17)
+![Availability](https://img.shields.io/badge/STATUS-OPEN%20TO%20INTERNSHIPS-63704A?style=for-the-badge&labelColor=201D17)
+
+<br/>
+
+**AI Engineering · Machine Learning · Software Engineering**
+
+Third-year B.Tech student at KLH University, India.
+
+I develop intelligent applications that connect machine learning,
+data and reliable software systems to practical problems.
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GITHUB-201D17?style=for-the-badge&logo=github&logoColor=E7AF61)](https://github.com/itzPardhiv)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-201D17?style=for-the-badge&logo=linkedin&logoColor=E7AF61)](https://www.linkedin.com/in/aj-pardhiv-406a40333)
+[![Email](https://img.shields.io/badge/CONTACT-201D17?style=for-the-badge&logo=gmail&logoColor=E7AF61)](mailto:itzpardhiv@gmail.com)
 
 </div>
 
----
+<img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=906332&height=2"/>
 
-# Hi, I'm Pardhiv.
+## ![01 — Selected Engineering Projects][projects-icon]
 
-I'm a **3rd-year B.Tech student in Artificial Intelligence & Data Science** at **KLH University**.
+### 01 / BharatVoice AI
 
-I'm interested in understanding how software, data, and AI come together to solve practical problems.
+**Multilingual voice-first retail intelligence platform**
 
-Most of my learning happens through building.
+An accessible retail management and point-of-sale system integrating Indic speech recognition, voice-controlled operations and double-entry financial accounting.
 
-I experiment with **machine learning models, data analysis, full-stack applications, AI-powered tools, and developer projects**—then improve them through iteration.
+`Python` `FastAPI` `React` `TypeScript` `Voice AI`
 
-I'm still learning.
-That's the point.
+- Multilingual speech integration
+- Voice-controlled retail operations
+- Financial transaction safeguards
+- 119 passing tests reported in the project documentation
 
----
-
-# What I'm Building
-
-My projects usually sit somewhere between **AI, software engineering, and data**.
-
-### Artificial Intelligence & Machine Learning
-
-* Machine learning applications
-* Natural Language Processing
-* Classification and regression
-* Recommendation and ranking systems
-* AI-assisted workflows
-* Experimenting with AI agents
-
-### Data
-
-* Exploratory Data Analysis
-* Data visualization
-* Business analytics
-* Forecasting
-* Feature engineering
-* Interactive dashboards
-
-### Software Engineering
-
-* Full-stack web applications
-* REST APIs
-* React applications
-* Python backends
-* Database-driven systems
-* Deployment and cloud platforms
+[Repository →](https://github.com/itzPardhiv/BharatVoiceAI)
 
 ---
 
-# Selected Projects
+### 02 / FlowSight
 
-These are some of the projects I've built while learning.
+**Geospatial intelligence and spatial impact analysis**
 
-## SmartHire AI
+An analytical system for evaluating geographical relationships, spatial impact and route exposure using computational geospatial methods.
 
-**Resume screening and candidate ranking using NLP.**
+`Python` `NumPy` `Pandas` `Geospatial Analytics`
 
-SmartHire AI compares resumes against job descriptions, extracts relevant skills, identifies gaps, and generates an explainable candidate ranking.
+- Haversine distance calculations
+- Spatial impact modelling
+- Route exposure analysis
+- Backend analytical algorithms
 
-**Tech**
-
-`Python` `Pandas` `scikit-learn` `TF-IDF` `Streamlit`
-
-**Learning**
-
-NLP · Text similarity · Ranking · Explainability · ML applications
-
-→ [View project](https://github.com/itzPardhiv/FUTURE_ML_03)
+[Repository →](https://github.com/itzPardhiv/FlowSight)
 
 ---
 
-## AI Ticket Desk
+### 03 / SmartHire AI
 
-**Machine learning for support-ticket classification.**
+**Explainable NLP-based candidate screening**
 
-A classification system that analyzes customer support tickets and predicts their category and priority.
+A local-first applicant tracking prototype combining resume classification, skill extraction and explainable candidate ranking.
 
-Built using a dataset containing **47,000+ support-ticket records**.
+`Python` `TF-IDF` `LinearSVC` `Streamlit`
 
-**Tech**
+- Resume classification across 24 categories
+- Job-description similarity and skill-gap analysis
+- Explainable candidate scoring
+- Reported classifier accuracy: 71.03%
 
-`Python` `scikit-learn` `TF-IDF` `LinearSVC` `Logistic Regression`
-
-**Learning**
-
-NLP · Classification · Feature engineering · Model evaluation
-
-→ [View project](https://github.com/itzPardhiv/FUTURE_ML_02)
+[Repository →](https://github.com/itzPardhiv/FUTURE_ML_03)
 
 ---
 
-## Retail Forecasting Intelligence
+### 04 / Ticket Desk AI
 
-**Exploring sales trends and future demand.**
+**Machine learning for support-ticket intelligence**
 
-An interactive analytics and forecasting application for understanding historical sales patterns and generating demand forecasts.
+An NLP application for classifying support requests, predicting priority and assisting support-team routing.
 
-**Tech**
+`Python` `scikit-learn` `NLP` `Logistic Regression`
 
-`Python` `Pandas` `scikit-learn` `Prophet` `Plotly` `Streamlit`
+- 47,000+ support-ticket records
+- Category and priority prediction
+- SLA recommendations
+- Intelligent workflow automation
 
-**Learning**
-
-Time-series analysis · Forecasting · Visualization · Data storytelling
-
-→ [View project](https://github.com/itzPardhiv/FUTURE_ML_01)
-
----
-
-## Web Development Projects
-
-A collection of projects built while strengthening my frontend development fundamentals.
-
-**Tech**
-
-`HTML` `CSS` `JavaScript`
-
-→ [Project 01](https://github.com/itzPardhiv/SCT_WD_1)
-→ [Project 02](https://github.com/itzPardhiv/SCT_WD_2)
+[Repository →](https://github.com/itzPardhiv/FUTURE_ML_02)
 
 ---
 
-# My Toolkit
+### 05 / Retail Forecasting Intelligence
+
+**Time-series forecasting and business analytics**
+
+An interactive forecasting application combining historical sales analysis, statistical modelling and decision-support visualizations.
+
+`Python` `Prophet` `Pandas` `Plotly` `Streamlit`
+
+- Trend and seasonality decomposition
+- Regression-based forecasting
+- Forecast uncertainty visualization
+- Interactive business intelligence dashboards
+
+[Repository →](https://github.com/itzPardhiv/FUTURE_ML_01)
+
+---
+
+### 06 / Prestige
+
+**Cipher intelligence and analysis system**
+
+A full-stack application for cipher analysis and structured investigation workflows.
+
+`TypeScript` `React` `Supabase` `Vite`
+
+[Repository →](https://github.com/itzPardhiv/Prestige)
+
+<img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=906332&height=2"/>
+
+## ![02 — Technical Expertise][stack-icon]
 
 <div align="center">
 
-### Languages
+### PROGRAMMING LANGUAGES
 
-<img src="https://skillicons.dev/icons?i=python,typescript,javascript,java,html,css,sql" />
+![Python](https://img.shields.io/badge/Python-201D17?style=for-the-badge&logo=python&logoColor=E7AF61)
+![TypeScript](https://img.shields.io/badge/TypeScript-201D17?style=for-the-badge&logo=typescript&logoColor=E7AF61)
+![JavaScript](https://img.shields.io/badge/JavaScript-201D17?style=for-the-badge&logo=javascript&logoColor=E7AF61)
+![Java](https://img.shields.io/badge/Java-201D17?style=for-the-badge&logo=openjdk&logoColor=E7AF61)
+![SQL](https://img.shields.io/badge/SQL-201D17?style=for-the-badge&logo=postgresql&logoColor=E7AF61)
 
-<br/><br/>
+### ARTIFICIAL INTELLIGENCE & DATA
 
-### Web Development
+![PyTorch](https://img.shields.io/badge/PyTorch-201D17?style=for-the-badge&logo=pytorch&logoColor=E7AF61)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-201D17?style=for-the-badge&logo=scikitlearn&logoColor=E7AF61)
+![Pandas](https://img.shields.io/badge/Pandas-201D17?style=for-the-badge&logo=pandas&logoColor=E7AF61)
+![NumPy](https://img.shields.io/badge/NumPy-201D17?style=for-the-badge&logo=numpy&logoColor=E7AF61)
+![Streamlit](https://img.shields.io/badge/Streamlit-201D17?style=for-the-badge&logo=streamlit&logoColor=E7AF61)
 
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,express,fastapi" />
+### SOFTWARE ENGINEERING
 
-<br/><br/>
+![React](https://img.shields.io/badge/React-201D17?style=for-the-badge&logo=react&logoColor=E7AF61)
+![FastAPI](https://img.shields.io/badge/FastAPI-201D17?style=for-the-badge&logo=fastapi&logoColor=E7AF61)
+![Node.js](https://img.shields.io/badge/Node.js-201D17?style=for-the-badge&logo=nodedotjs&logoColor=E7AF61)
+![Supabase](https://img.shields.io/badge/Supabase-201D17?style=for-the-badge&logo=supabase&logoColor=E7AF61)
+![Tailwind](https://img.shields.io/badge/Tailwind-201D17?style=for-the-badge&logo=tailwindcss&logoColor=E7AF61)
 
-### Data & Machine Learning
+### DEVELOPMENT & INFRASTRUCTURE
 
-<img src="https://skillicons.dev/icons?i=python,pytorch" />
-
-<br/><br/>
-
-### Tools & Platforms
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,gcp,vercel,figma" />
+![Git](https://img.shields.io/badge/Git-201D17?style=for-the-badge&logo=git&logoColor=E7AF61)
+![GitHub](https://img.shields.io/badge/GitHub-201D17?style=for-the-badge&logo=github&logoColor=E7AF61)
+![Linux](https://img.shields.io/badge/Linux-201D17?style=for-the-badge&logo=linux&logoColor=E7AF61)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-201D17?style=for-the-badge&logo=googlecloud&logoColor=E7AF61)
+![Vercel](https://img.shields.io/badge/Vercel-201D17?style=for-the-badge&logo=vercel&logoColor=E7AF61)
 
 </div>
 
----
+### Technical Interests
 
-# What I'm Learning
+| Domain | Focus |
+|:---|:---|
+| Applied AI | Intelligent applications, NLP, LLM systems |
+| Machine Learning | Classification, forecasting, model evaluation |
+| Software Engineering | APIs, system architecture, testing |
+| Data Science | Statistical analysis, feature engineering |
+| MLOps | Deployment, reproducibility, CI/CD |
 
-I'm currently working on moving from **building individual projects** toward understanding how complete software systems are designed.
+<img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=906332&height=2"/>
 
-| Area                 | Current Focus                                           |
-| -------------------- | ------------------------------------------------------- |
-| Machine Learning     | Model building, evaluation & feature engineering        |
-| NLP                  | Text classification, embeddings & language applications |
-| AI                   | LLMs, AI agents & AI-powered applications               |
-| Full Stack           | React, APIs, databases & authentication                 |
-| Data                 | Analytics, visualization & forecasting                  |
-| Cloud                | Deployment, infrastructure & MLOps fundamentals         |
-| Software Engineering | Architecture, testing & maintainable code               |
+## ![03 — Experience and Contributions][experience-icon]
 
----
-
-# Experience
-
-## Machine Learning Intern
-
+### Machine Learning Intern
 **Future Interns · 2026**
 
-Worked on practical machine-learning projects covering NLP, forecasting, analytics, and AI-assisted workflows.
+Developed applied machine-learning projects covering time-series forecasting, NLP-based classification and candidate ranking.
 
-During the internship I:
+- Built end-to-end machine-learning applications.
+- Implemented preprocessing, feature extraction and inference workflows.
+- Developed interactive dashboards for communicating analytical results.
 
-* Built a sales and demand forecasting project
-* Developed a support-ticket classification system
-* Built a resume screening and candidate ranking application
-* Created interactive ML dashboards
-* Worked with Python, Pandas, scikit-learn, TF-IDF, Streamlit, and Plotly
+### Web Development Intern
+**SkillCraft Technology · 2026**
 
-The experience helped me understand how ML concepts translate into usable applications rather than remaining inside notebooks.
+Developed responsive web applications using modern frontend technologies, focusing on application logic and user-interface implementation.
 
----
-
-## Open Source Contributor
-
+### Open Source Contributor
 **SSOC / GSSoC · 2026**
 
-Participating in open-source programs and learning how software is developed collaboratively.
+Participating in collaborative development through issue-based workflows, documentation and pull requests.
 
-Areas I'm exploring:
+<img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=906332&height=2"/>
 
-* Git & GitHub workflows
-* Pull requests
-* Documentation
-* Issue-based development
-* Collaborative software engineering
-* Open-source communities
+## ![04 — Credentials][credentials-icon]
 
----
+| Credential / Programme | Organization |
+|:---|:---|
+| Google Data Analytics Professional Certificate | Google |
+| Machine Learning Internship | Future Interns |
+| Web Development Internship | SkillCraft Technology |
+| Season 5 Open Source Contributor | SSOC |
+| Contributor / Mentee | GSSoC 2026 |
 
-# Achievements
+<img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=906332&height=2"/>
 
-<div align="center">
-
-| Achievement               |                             |
-| ------------------------- | --------------------------- |
-| **Google Data Analytics** | Professional Certificate    |
-| **Future Interns**        | Machine Learning Internship |
-| **SSOC Season 5**         | Open Source Contributor     |
-| **GSSoC 2026**            | Contributor / Mentee        |
-| **GitHub Pull Shark**     | GitHub Achievement          |
-| **GitHub Quickdraw**      | GitHub Achievement          |
-
-</div>
-
----
-
-# Certifications
+## ![05 — Development Activity][activity-icon]
 
 <div align="center">
 
-![Google Data Analytics](https://img.shields.io/badge/Google%20Data%20Analytics-Professional%20Certificate-4285F4?style=flat-square\&logo=google\&logoColor=white)
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=itzPardhiv&show_icons=true&hide_border=false&border_color=906332&bg_color=201D17&title_color=E7AF61&icon_color=B96832&text_color=BFA981&include_all_commits=true"/>
 
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-AI%20Learning-4285F4?style=flat-square\&logo=googlecloud\&logoColor=white)
-
-![AWS](https://img.shields.io/badge/AWS-Cloud%20Foundations-232F3E?style=flat-square\&logo=amazonaws\&logoColor=white)
-
-![Oracle](https://img.shields.io/badge/Oracle-Database%20%26%20Cloud-F80000?style=flat-square\&logo=oracle\&logoColor=white)
-
-![NPTEL](https://img.shields.io/badge/NPTEL-Technical%20Learning-4F46E5?style=flat-square)
-
-![Cisco](https://img.shields.io/badge/Cisco-Technology%20Learning-1BA0D7?style=flat-square\&logo=cisco\&logoColor=white)
-
-</div>
-
----
-
-# GitHub Activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=itzPardhiv&show_icons=true&hide_border=true&bg_color=00000000&title_color=8B5CF6&icon_color=8B5CF6&text_color=9CA3AF&include_all_commits=true" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itzPardhiv&layout=compact&hide_border=true&bg_color=00000000&title_color=8B5CF6&text_color=9CA3AF" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itzPardhiv&layout=compact&hide_border=false&border_color=906332&bg_color=201D17&title_color=E7AF61&text_color=BFA981"/>
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=itzPardhiv&hide_border=true&background=00000000&ring=8B5CF6&fire=8B5CF6&currStreakLabel=9CA3AF&sideLabels=9CA3AF&dates=6B7280" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=itzPardhiv&bg_color=201D17&color=E7AF61&line=B96832&point=BFA981&area=true&hide_border=false&border_color=906332"/>
 
 </div>
 
----
+<img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=906332&height=2"/>
 
-# Contribution Activity
+## ![06 — Current Direction][contact-icon]
 
-<div align="center">
+Interested in developing intelligent software systems that move beyond isolated experiments into reliable, reproducible applications.
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=itzPardhiv&bg_color=00000000&color=9CA3AF&line=8B5CF6&point=8B5CF6&area=true&hide_border=true" />
+**Open to opportunities in:**
 
-</div>
-
----
-
-# Beyond the Projects
-
-I'm especially interested in the space between **learning technology and actually building with it**.
-
-I don't want to only learn another framework, library, or model.
-
-I want to understand:
-
-**Why does it work?**
-
-**When should it be used?**
-
-**How do you turn it into a real application?**
-
-**How do you make that application reliable and useful?**
-
-That's what I'm trying to get better at through every project.
-
----
-
-# Current Focus
-
-```text
-THIRD YEAR · B.TECH AI & DATA SCIENCE
-
-LEARNING
-├── Machine Learning
-├── Natural Language Processing
-├── Generative AI
-├── AI Agents
-├── Full-Stack Development
-├── Data Analytics
-└── Cloud & MLOps
-
-BUILDING
-├── AI/ML Projects
-├── Full-Stack Applications
-├── Data-driven Products
-├── Developer Tools
-└── Open-Source Contributions
-
-EXPLORING
-├── Agentic AI
-├── LLM Applications
-├── Software Architecture
-├── Cloud Engineering
-└── Applied AI Research
-```
-
----
-
-# What I'm Looking For
-
-I'm currently interested in opportunities where I can **learn, contribute, and build**.
-
-* AI / ML Internships
-* Data Science Internships
-* Software Engineering Internships
-* Open-source programs
-* Hackathons
-* Research opportunities
-* Interesting technical collaborations
-
----
+- Artificial Intelligence & Machine Learning
+- Software Engineering
+- Data Science
+- Applied AI Research
+- Open-source collaboration
 
 <div align="center">
-
-# Let's build.
-
-I'm always interested in interesting problems, new technologies,
-and people who enjoy building things.
 
 <br/>
 
-<a href="https://github.com/itzPardhiv">GitHub</a>
-  ·   <a href="https://www.linkedin.com/in/aj-pardhiv-406a40333">LinkedIn</a>
-  ·   <a href="mailto:itzpardhiv@gmail.com">Email</a>
+**UNDERSTAND THE PROBLEM. ENGINEER THE SOLUTION.**
 
-<br/><br/>
+<br/>
 
-<sub>B.Tech 3rd Year · Artificial Intelligence & Data Science · India</sub>
+[LinkedIn](https://www.linkedin.com/in/aj-pardhiv-406a40333)
+&nbsp; | &nbsp;
+[Email](mailto:itzpardhiv@gmail.com)
+&nbsp; | &nbsp;
+[Repositories](https://github.com/itzPardhiv?tab=repositories)
+
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=201D17&height=70&section=footer&text=DESIGN%20%2F%20DEVELOP%20%2F%20VALIDATE&fontColor=E7AF61&fontSize=15&fontFamily=monospace"/>
 
 </div>
+
+<!-- CUSTOM TECHNICAL INSIGNIA -->
+
+[projects-icon]: https://img.shields.io/badge/01%20%2F%20SELECTED%20ENGINEERING%20PROJECTS-201D17?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTMgM2g3djdIM3ogTTE0IDNoN3Y3aC03eiBNMyAxNGg3djdIM3ogTTE0IDE0aDd2N2gtN3oiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0Y0Qjg2MCIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8%2BPC9zdmc%2B
+
+[stack-icon]: https://img.shields.io/badge/02%20%2F%20TECHNICAL%20EXPERTISE-201D17?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTggNWwtNiA3IDYgNyBNMTYgNWw2IDctNiA3IE0xNCAzbC00IDE4IiBmaWxsPSJub25lIiBzdHJva2U9IiNGNEI4NjAiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg%3D%3D
+
+[experience-icon]: https://img.shields.io/badge/03%20%2F%20EXPERIENCE%20AND%20CONTRIBUTIONS-201D17?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTMgN2gxOHYxNEgzeiBNOCA3VjNoOHY0IE0zIDEyaDE4IE0xMCAxMnYzaDR2LTMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0Y0Qjg2MCIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8%2BPC9zdmc%2B
+
+[credentials-icon]: https://img.shields.io/badge/04%20%2F%20CREDENTIALS-201D17?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTEyIDJsOCA0djdsLTggOS04LTlWNnogTTggMTFsMyAzIDUtNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjRCODYwIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4%3D
+
+[activity-icon]: https://img.shields.io/badge/05%20%2F%20DEVELOPMENT%20ACTIVITY-201D17?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTIgMTJoNWwzLTggNCAxNiAzLThoNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjRCODYwIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4%3D
+
+[contact-icon]: https://img.shields.io/badge/06%20%2F%20CURRENT%20DIRECTION-201D17?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTMgNGgxOHYxNkgzeiBNMyA1bDkgOCA5LTgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0Y0Qjg2MCIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8%2BPC9zdmc%2B
